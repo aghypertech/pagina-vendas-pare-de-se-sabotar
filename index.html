@@ -1,0 +1,476 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pare de Se Sabotar - Benedito Rodrigo</title>
+    <meta name="description" content="Método digital para vencer a procrastinação e viver com propósito. Acesso imediato.">
+
+    <!-- Favicon (SVG com a inicial do produto) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f172a'/><text x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Poppins,Arial,sans-serif' font-size='38' font-weight='900' fill='%2322c55e'>P</text></svg>">
+    <link rel="alternate icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f172a'/><text x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-size='38' font-weight='900' fill='%2322c55e'>P</text></svg>">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '726022727205241');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=726022727205241&ev=PageView&noscript=1"
+    /></noscript>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .cta-button:hover {
+            box-shadow: 0 0 25px rgba(34, 197, 94, 0.5);
+        }
+        .device-glow {
+            filter: drop-shadow(0 20px 40px rgba(34, 197, 94, 0.25));
+        }
+    </style>
+<script defer src="/static/js/bundle.js"></script><script>
+if(window.self!==window.top){
+  var s=document.createElement("script");s.src="/visual-edit-overlay.js";document.head.appendChild(s);
+  window.tailwind=window.tailwind||{};tailwind.config={corePlugins:{preflight:false}};var t=document.createElement("script");t.src="https://cdn.tailwindcss.com";document.head.appendChild(t);
+}
+</script>
+</head>
+<body class="bg-slate-50 text-slate-700">
+
+    <!-- BARRA DE CONTAGEM REGRESSIVA (topo, sticky) -->
+    <div id="countdown-bar" class="bg-gradient-to-r from-red-600 via-orange-500 to-red-600 text-white py-2.5 px-4 sticky top-0 z-50 shadow-lg" data-testid="countdown-bar">
+        <div class="container mx-auto flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-center">
+            <span class="flex items-center gap-2 text-sm md:text-base font-semibold">
+                <i data-lucide="flame" class="w-4 h-4 md:w-5 md:h-5"></i>
+                OFERTA DE LANÇAMENTO EXPIRA EM:
+            </span>
+            <div class="flex items-center gap-1.5 font-mono font-black text-lg md:text-xl tabular-nums" data-testid="countdown-display">
+                <span class="bg-black/25 rounded px-2 py-0.5 min-w-[2.2rem] text-center" id="cd-hours">00</span>
+                <span>:</span>
+                <span class="bg-black/25 rounded px-2 py-0.5 min-w-[2.2rem] text-center" id="cd-minutes">00</span>
+                <span>:</span>
+                <span class="bg-black/25 rounded px-2 py-0.5 min-w-[2.2rem] text-center" id="cd-seconds">00</span>
+            </div>
+            <a href="#preco" class="hidden md:inline-flex items-center gap-1 bg-white text-red-600 font-bold text-xs px-3 py-1 rounded-full hover:bg-slate-100 transition" data-testid="countdown-cta">
+                GARANTIR AGORA <i data-lucide="arrow-right" class="w-3 h-3"></i>
+            </a>
+        </div>
+    </div>
+
+    <header class="bg-slate-900 text-white" data-testid="hero-section">
+        <div class="container mx-auto px-6 py-20 text-center">
+            <span class="inline-block bg-green-500/10 text-green-400 border border-green-500/30 text-xs font-semibold tracking-widest uppercase px-4 py-1.5 rounded-full mb-6" data-testid="hero-badge">
+                Acesso Digital • 100% Online
+            </span>
+            <h1 class="text-4xl md:text-6xl font-black leading-tight mb-6" data-testid="hero-headline">
+                Pare de se sabotar. <br class="hidden md:block">
+                <span class="text-green-400">Comece a prosperar.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto mb-10" data-testid="hero-subheadline">
+                O método digital para vencer a procrastinação e viver com propósito.
+            </p>
+
+            <img src="capa_ebook_hotmart.png"
+                 alt="Capa do conteúdo digital Pare de Se Sabotar"
+                 class="w-56 md:w-72 mx-auto mb-8 shadow-2xl rounded-lg transform transition-transform duration-500 hover:scale-105"
+                 data-testid="hero-cover-image">
+
+            <a href="https://pay.hotmart.com/I100471987W" class="cta-button purchase-trigger inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-10 rounded-full text-lg shadow-lg transform transition-all duration-300 hover:scale-110" data-testid="hero-cta-button">
+                QUERO DESTRAVAR MINHA VIDA AGORA!
+            </a>
+            <p class="mt-4 text-sm text-slate-400 italic" data-testid="hero-cta-subtext">Acesso imediato • 100% digital • Leia onde estiver</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-16 md:py-24">
+
+        <section class="max-w-4xl mx-auto text-center mb-16 md:mb-24" data-testid="pains-section">
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-800 mb-12">Você se identifica com algum desses sinais?</h2>
+            <div class="grid md:grid-cols-3 gap-6 text-left">
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-slate-100" data-testid="pain-card-1">
+                    <i data-lucide="clock-3" class="w-10 h-10 text-amber-500 mb-3"></i>
+                    <h3 class="font-bold text-lg mb-2">Procrastinação Tóxica</h3>
+                    <p class="text-sm">Você sabe exatamente o que precisa fazer, mas algo invisível te paralisa e te empurra para as redes sociais.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-slate-100" data-testid="pain-card-2">
+                    <i data-lucide="lock-keyhole" class="w-10 h-10 text-amber-500 mb-3"></i>
+                    <h3 class="font-bold text-lg mb-2">Cela Invisível</h3>
+                    <p class="text-sm">Parece que existe um "botão de pausa" ligado na sua mente que impede você de evoluir financeiramente.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-slate-100" data-testid="pain-card-3">
+                    <i data-lucide="brain-circuit" class="w-10 h-10 text-amber-500 mb-3"></i>
+                    <h3 class="font-bold text-lg mb-2">Falta de Propósito</h3>
+                    <p class="text-sm">Ocupação não é produção. Você vive cansado, mas sente que não está construindo nada real.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-5xl mx-auto mb-16 md:mb-24 bg-white rounded-3xl p-8 md:p-12 shadow-xl border border-slate-100" data-testid="author-section">
+            <div class="flex flex-col md:flex-row items-center gap-8">
+                <div class="w-32 h-32 md:w-48 md:h-48 rounded-full bg-slate-200 overflow-hidden flex-shrink-0 border-4 border-green-500">
+                    <img src="benedito.jpg" alt="Benedito Rodrigo" class="w-full h-full object-cover" data-testid="author-image">
+                </div>
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-bold mb-4">Quem vai te guiar?</h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        Meu nome é <strong>Benedito Rodrigo</strong>. Sou Desenvolvedor de Software, Especialista em Alta Performance e Ministro Extraordinário da Comunhão. Durante anos, fui meu próprio maior inimigo, vendo o tempo passar enquanto minhas ideias morriam na gaveta. Descobri que a verdadeira produtividade só nasce quando unimos <strong>estratégia técnica, mentalidade forte e propósito real</strong>. Este guia não é teoria de internet; é o caminho que eu trilhei para sair da inércia e que agora entrego em suas mãos.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-16 md:mb-24" data-testid="plan-section">
+            <div class="flex flex-col md:flex-row items-center gap-10 md:gap-16">
+                <div class="md:w-1/2">
+                    <div class="relative device-glow" data-testid="plan-digital-mockup">
+                        <!-- Mockup de tablet com interface digital do método -->
+                        <div class="relative rounded-[2.2rem] bg-gradient-to-br from-slate-900 to-slate-800 p-3 shadow-2xl aspect-[4/5] max-w-sm mx-auto">
+                            <div class="absolute top-1/2 -right-1 -translate-y-1/2 w-1 h-10 bg-slate-700 rounded-l"></div>
+                            <div class="absolute top-1/2 -right-1 translate-y-4 w-1 h-6 bg-slate-700 rounded-l"></div>
+                            <div class="rounded-[1.8rem] bg-white h-full w-full overflow-hidden flex flex-col">
+                                <!-- status bar -->
+                                <div class="flex justify-between items-center px-5 pt-3 pb-1 text-[10px] font-semibold text-slate-600">
+                                    <span>9:41</span>
+                                    <div class="flex gap-1 items-center">
+                                        <i data-lucide="wifi" class="w-3 h-3"></i>
+                                        <i data-lucide="battery-full" class="w-3.5 h-3.5"></i>
+                                    </div>
+                                </div>
+                                <!-- app header -->
+                                <div class="px-5 pt-2 pb-3 border-b border-slate-100">
+                                    <p class="text-[10px] uppercase tracking-widest text-green-600 font-bold">Módulo 02</p>
+                                    <p class="text-sm font-black text-slate-900 leading-tight">Regra dos 70%</p>
+                                </div>
+                                <!-- content blocks -->
+                                <div class="flex-1 px-5 py-4 space-y-3">
+                                    <div class="h-2 bg-slate-200 rounded-full w-11/12"></div>
+                                    <div class="h-2 bg-slate-200 rounded-full w-10/12"></div>
+                                    <div class="h-2 bg-slate-200 rounded-full w-8/12"></div>
+                                    <div class="h-24 rounded-lg bg-gradient-to-br from-green-500 to-emerald-600 flex items-center justify-center shadow-md">
+                                        <i data-lucide="play" class="w-8 h-8 text-white fill-white"></i>
+                                    </div>
+                                    <!-- progress -->
+                                    <div>
+                                        <div class="flex justify-between text-[10px] font-semibold text-slate-600 mb-1">
+                                            <span>Progresso</span>
+                                            <span class="text-green-600">68%</span>
+                                        </div>
+                                        <div class="h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                                            <div class="h-full w-[68%] bg-gradient-to-r from-green-400 to-green-600 rounded-full"></div>
+                                        </div>
+                                    </div>
+                                    <!-- checklist -->
+                                    <div class="space-y-1.5 pt-1">
+                                        <div class="flex items-center gap-2 text-[11px] text-slate-700">
+                                            <div class="w-3.5 h-3.5 rounded-full bg-green-500 flex items-center justify-center">
+                                                <i data-lucide="check" class="w-2.5 h-2.5 text-white"></i>
+                                            </div>
+                                            <span class="line-through text-slate-400">Identificar gatilhos</span>
+                                        </div>
+                                        <div class="flex items-center gap-2 text-[11px] text-slate-700">
+                                            <div class="w-3.5 h-3.5 rounded-full bg-green-500 flex items-center justify-center">
+                                                <i data-lucide="check" class="w-2.5 h-2.5 text-white"></i>
+                                            </div>
+                                            <span class="line-through text-slate-400">Definir bloco de ação</span>
+                                        </div>
+                                        <div class="flex items-center gap-2 text-[11px] text-slate-700 font-semibold">
+                                            <div class="w-3.5 h-3.5 rounded-full border-2 border-green-500"></div>
+                                            <span>Executar em 25min</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- nav bar -->
+                                <div class="border-t border-slate-100 flex justify-around py-2 px-4 bg-slate-50">
+                                    <i data-lucide="book-open" class="w-4 h-4 text-green-600"></i>
+                                    <i data-lucide="target" class="w-4 h-4 text-slate-400"></i>
+                                    <i data-lucide="bar-chart-3" class="w-4 h-4 text-slate-400"></i>
+                                    <i data-lucide="user" class="w-4 h-4 text-slate-400"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="absolute -bottom-4 -left-4 md:-left-6 bg-white px-4 py-2 rounded-xl shadow-lg flex items-center gap-2 border border-slate-100">
+                            <i data-lucide="wifi" class="w-5 h-5 text-green-500"></i>
+                            <span class="text-sm font-semibold text-slate-800">Online, em qualquer lugar</span>
+                        </div>
+                        <div class="absolute -top-4 -right-2 md:-right-4 bg-white px-3 py-2 rounded-xl shadow-lg flex items-center gap-2 border border-slate-100">
+                            <i data-lucide="trending-up" class="w-5 h-5 text-green-500"></i>
+                            <span class="text-sm font-semibold text-slate-800">Progresso diário</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-800 mb-6">Um plano de ação digital, <br class="hidden md:block">não apenas uma leitura.</h2>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 text-green-500 mr-3 mt-1 flex-shrink-0"></i>
+                            <span>Desative os <strong>gatilhos de fuga</strong> que te fazem perder horas no celular.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 text-green-500 mr-3 mt-1 flex-shrink-0"></i>
+                            <span>Aplique a <strong>Regra dos 70%</strong>: aprenda a agir antes de estar "pronto".</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 text-green-500 mr-3 mt-1 flex-shrink-0"></i>
+                            <span>Descubra como alinhar seus talentos para gerar sua <strong>primeira renda com propósito</strong>.</span>
+                        </li>
+                        <li class="flex items-start font-bold text-green-700 bg-green-50 p-4 rounded-lg border border-green-200">
+                            <i data-lucide="gift" class="w-6 h-6 text-green-600 mr-3 mt-1 flex-shrink-0"></i>
+                            <span>BÔNUS: Protocolo de 7 passos para sair da inércia em dias difíceis.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-slate-100 -mx-6 px-6 py-16 md:rounded-xl md:mx-0 mb-16 md:mb-24" data-testid="testimonials-section">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-800 mb-4">Quem já aplicou o método</h2>
+                <div class="flex items-center justify-center gap-2 mb-10" data-testid="overall-rating">
+                    <div class="flex text-amber-400">
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <span class="text-slate-600 text-sm font-semibold">Avaliação média 5.0 dos alunos</span>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!--
+                        ============================================================
+                        DEPOIMENTO 1 — Para trocar a foto, edite o src da <img> abaixo
+                        Ex.: src="fotos/aluno-marina.jpg"  (arquivo no seu servidor)
+                           ou src="https://seudominio.com/fotos/marina.jpg"
+                        ============================================================
+                    -->
+                    <div class="bg-white p-6 rounded-lg shadow-md text-left relative pt-14" data-testid="testimonial-1">
+                        <img src="fotos/aluno-1.jpg"
+                             alt="Foto de Marina S."
+                             class="absolute -top-7 left-6 w-14 h-14 rounded-full object-cover border-4 border-white shadow-md bg-slate-200"
+                             onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Marina+S&background=22c55e&color=fff&size=128&bold=true';"
+                             data-testid="testimonial-photo-1">
+                        <i data-lucide="quote" class="absolute top-4 right-4 w-10 h-10 text-slate-100"></i>
+                        <div class="flex text-amber-400 mb-3" data-testid="testimonial-stars-1">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="mb-4 text-sm">"Esse conteúdo falou exatamente o que eu precisava ouvir. Me destravou de uma forma que nada antes conseguiu."</p>
+                        <p class="font-bold text-slate-800">– Marina S.</p>
+                        <p class="text-xs text-slate-500">Aluna verificada</p>
+                    </div>
+
+                    <!--
+                        ============================================================
+                        DEPOIMENTO 2 — edite o src da <img> abaixo para trocar a foto
+                        ============================================================
+                    -->
+                    <div class="bg-white p-6 rounded-lg shadow-md text-left relative pt-14" data-testid="testimonial-2">
+                        <img src="fotos/aluno-2.jpg"
+                             alt="Foto de Daiane C."
+                             class="absolute -top-7 left-6 w-14 h-14 rounded-full object-cover border-4 border-white shadow-md bg-slate-200"
+                             onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Daiane+C&background=0ea5e9&color=fff&size=128&bold=true';"
+                             data-testid="testimonial-photo-2">
+                        <i data-lucide="quote" class="absolute top-4 right-4 w-10 h-10 text-slate-100"></i>
+                        <div class="flex text-amber-400 mb-3" data-testid="testimonial-stars-2">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="mb-4 text-sm">"É como se o Benedito tivesse escrito o plano de saída da minha vida. Simplesmente prático."</p>
+                        <p class="font-bold text-slate-800">– Daiane C.</p>
+                        <p class="text-xs text-slate-500">Aluna verificada</p>
+                    </div>
+
+                    <!--
+                        ============================================================
+                        DEPOIMENTO 3 — edite o src da <img> abaixo para trocar a foto
+                        ============================================================
+                    -->
+                    <div class="bg-white p-6 rounded-lg shadow-md text-left relative pt-14" data-testid="testimonial-3">
+                        <img src="fotos/aluno-3.jpg"
+                             alt="Foto de João L."
+                             class="absolute -top-7 left-6 w-14 h-14 rounded-full object-cover border-4 border-white shadow-md bg-slate-200"
+                             onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Joao+L&background=f59e0b&color=fff&size=128&bold=true';"
+                             data-testid="testimonial-photo-3">
+                        <i data-lucide="quote" class="absolute top-4 right-4 w-10 h-10 text-slate-100"></i>
+                        <div class="flex text-amber-400 mb-3" data-testid="testimonial-stars-3">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="mb-4 text-sm">"Aplicando só o capítulo bônus já mudei minha rotina de trabalho. Recomendo demais!"</p>
+                        <p class="font-bold text-slate-800">– João L.</p>
+                        <p class="text-xs text-slate-500">Aluno verificado</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="preco" class="bg-white max-w-4xl mx-auto p-8 md:p-12 rounded-2xl shadow-2xl border-4 border-green-500 text-center mb-16 md:mb-24 relative overflow-hidden" data-testid="price-section">
+            <div class="absolute top-0 right-0 bg-green-500 text-white px-4 py-1 font-bold text-sm rounded-bl-lg">OFERTA DE LANÇAMENTO</div>
+            <p class="text-slate-800 text-xl font-bold mb-4 uppercase tracking-widest">Acesso Vitalício</p>
+
+            <!-- Contador regressivo grande dentro do card de preço -->
+            <div class="bg-slate-900 text-white rounded-xl py-4 px-6 max-w-md mx-auto mb-6 shadow-lg" data-testid="price-countdown">
+                <p class="text-xs uppercase tracking-widest text-red-400 font-bold mb-2 flex items-center justify-center gap-1.5">
+                    <i data-lucide="timer" class="w-4 h-4"></i> Esta oferta expira em
+                </p>
+                <div class="flex items-center justify-center gap-2 md:gap-3">
+                    <div class="flex flex-col items-center">
+                        <span class="bg-gradient-to-b from-red-500 to-red-700 text-white font-mono font-black text-2xl md:text-4xl rounded-lg px-3 md:px-4 py-2 min-w-[3rem] md:min-w-[4rem] tabular-nums shadow-inner" id="cd-big-hours">00</span>
+                        <span class="text-[10px] uppercase text-slate-400 mt-1 font-semibold">Horas</span>
+                    </div>
+                    <span class="text-red-500 font-black text-2xl md:text-3xl -mt-4">:</span>
+                    <div class="flex flex-col items-center">
+                        <span class="bg-gradient-to-b from-red-500 to-red-700 text-white font-mono font-black text-2xl md:text-4xl rounded-lg px-3 md:px-4 py-2 min-w-[3rem] md:min-w-[4rem] tabular-nums shadow-inner" id="cd-big-minutes">00</span>
+                        <span class="text-[10px] uppercase text-slate-400 mt-1 font-semibold">Minutos</span>
+                    </div>
+                    <span class="text-red-500 font-black text-2xl md:text-3xl -mt-4">:</span>
+                    <div class="flex flex-col items-center">
+                        <span class="bg-gradient-to-b from-red-500 to-red-700 text-white font-mono font-black text-2xl md:text-4xl rounded-lg px-3 md:px-4 py-2 min-w-[3rem] md:min-w-[4rem] tabular-nums shadow-inner" id="cd-big-seconds">00</span>
+                        <span class="text-[10px] uppercase text-slate-400 mt-1 font-semibold">Segundos</span>
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-2xl text-slate-400 line-through">De R$ 97,00</p>
+            <p class="text-7xl md:text-9xl font-black text-green-600 my-4" data-testid="price-amount">R$ 27</p>
+            <p class="text-slate-600 mb-8 font-semibold uppercase">ou 3x de R$ 9,64</p>
+
+            <a href="https://pay.hotmart.com/I100471987W" class="cta-button purchase-trigger inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-5 px-12 rounded-full text-xl shadow-lg transform transition-all duration-300 hover:scale-110 mb-6" data-testid="price-cta-button">
+                SIM! QUERO MEU ACESSO IMEDIATO
+            </a>
+
+            <div class="flex flex-wrap justify-center gap-6 text-slate-500 text-sm mt-4" data-testid="price-benefits">
+                <span class="flex items-center"><i data-lucide="smartphone" class="w-4 h-4 mr-1 text-green-500"></i> Acesso no celular e PC</span>
+                <span class="flex items-center"><i data-lucide="shield-check" class="w-4 h-4 mr-1 text-green-500"></i> 7 dias de garantia</span>
+                <span class="flex items-center"><i data-lucide="zap" class="w-4 h-4 mr-1 text-green-500"></i> Acesso imediato</span>
+            </div>
+        </section>
+
+        <section class="max-w-4xl mx-auto" data-testid="faq-section">
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-800 mb-8 text-center">Tire suas dúvidas</h2>
+            <div class="space-y-4">
+                <details class="bg-white p-6 rounded-lg shadow-sm cursor-pointer border border-slate-100 group" data-testid="faq-1">
+                    <summary class="font-semibold text-lg flex justify-between items-center">
+                        Será que esse método funciona pra mim?
+                        <i data-lucide="chevron-down" class="transition-transform duration-300 group-open:rotate-180"></i>
+                    </summary>
+                    <p class="mt-4 text-slate-600">Com certeza! Ele foi escrito para quem está cansado de teorias e quer passos práticos. Se você sente que tem potencial mas vive "patinando", este método é o seu GPS.</p>
+                </details>
+                <details class="bg-white p-6 rounded-lg shadow-sm cursor-pointer border border-slate-100 group" data-testid="faq-2">
+                    <summary class="font-semibold text-lg flex justify-between items-center">
+                        Como recebo o acesso?
+                        <i data-lucide="chevron-down" class="transition-transform duration-300 group-open:rotate-180"></i>
+                    </summary>
+                    <p class="mt-4 text-slate-600">Imediatamente! Após a confirmação do pagamento, você recebe por e-mail seu login e senha para acessar todo o conteúdo digital em qualquer dispositivo (celular, tablet ou computador).</p>
+                </details>
+                <details class="bg-white p-6 rounded-lg shadow-sm cursor-pointer border border-slate-100 group" data-testid="faq-3">
+                    <summary class="font-semibold text-lg flex justify-between items-center">
+                        E se eu não gostar do conteúdo?
+                        <i data-lucide="chevron-down" class="transition-transform duration-300 group-open:rotate-180"></i>
+                    </summary>
+                    <p class="mt-4 text-slate-600">Você tem 7 dias de garantia total. Se achar que não valeu o investimento, devolvemos 100% do seu dinheiro sem perguntas.</p>
+                </details>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-white mt-16 md:mt-24" data-testid="footer-section">
+         <div class="container mx-auto px-6 py-20 text-center">
+            <h2 class="text-3xl md:text-5xl font-bold mb-4">A decisão é sua.</h2>
+            <p class="text-lg md:text-xl text-slate-400 max-w-3xl mx-auto mb-10">O tempo vai passar de qualquer jeito. Você vai chegar no final do mês com orgulho do que construiu ou com a mesma desculpa de sempre?</p>
+            <a href="https://pay.hotmart.com/I100471987W" class="cta-button purchase-trigger inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-10 rounded-full text-lg shadow-lg transform transition-all duration-300 hover:scale-110" data-testid="footer-cta-button">
+                ESCOLHO MUDAR MINHA HISTÓRIA AGORA
+            </a>
+            <p class="text-center text-xs text-slate-600 mt-20">&copy; 2026 | Pare de se Sabotar | Benedito Rodrigo | Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        // ======================================================
+        // CONTADOR REGRESSIVO — oferta de lançamento de 24h
+        // Persistente por visitante (localStorage). Ao expirar,
+        // reinicia automaticamente para mais 24h.
+        // Para alterar a duração, edite a constante abaixo:
+        // ======================================================
+        const COUNTDOWN_HOURS = 24; // <-- altere aqui (ex: 12, 48)
+
+        (function initCountdown() {
+            const STORAGE_KEY = 'ps_countdown_end';
+            const DURATION_MS = COUNTDOWN_HOURS * 60 * 60 * 1000;
+            let endTs = parseInt(localStorage.getItem(STORAGE_KEY) || '0', 10);
+            const now = Date.now();
+            if (!endTs || endTs < now) {
+                endTs = now + DURATION_MS;
+                localStorage.setItem(STORAGE_KEY, String(endTs));
+            }
+
+            const pad = n => String(n).padStart(2, '0');
+            const ids = {
+                h:  ['cd-hours', 'cd-big-hours'],
+                m:  ['cd-minutes', 'cd-big-minutes'],
+                s:  ['cd-seconds', 'cd-big-seconds'],
+            };
+
+            function render() {
+                let diff = endTs - Date.now();
+                if (diff <= 0) {
+                    // reinicia o ciclo para manter a pressão de escassez
+                    endTs = Date.now() + DURATION_MS;
+                    localStorage.setItem(STORAGE_KEY, String(endTs));
+                    diff = DURATION_MS;
+                }
+                const totalSec = Math.floor(diff / 1000);
+                const h = Math.floor(totalSec / 3600);
+                const m = Math.floor((totalSec % 3600) / 60);
+                const s = totalSec % 60;
+                ids.h.forEach(id => { const el = document.getElementById(id); if (el) el.textContent = pad(h); });
+                ids.m.forEach(id => { const el = document.getElementById(id); if (el) el.textContent = pad(m); });
+                ids.s.forEach(id => { const el = document.getElementById(id); if (el) el.textContent = pad(s); });
+            }
+            render();
+            setInterval(render, 1000);
+        })();
+
+        // Rastreamento de clique nos botões de compra (InitiateCheckout)
+        document.querySelectorAll('.purchase-trigger').forEach(button => {
+            button.addEventListener('click', function() {
+                if (typeof fbq !== 'undefined') {
+                    fbq('track', 'InitiateCheckout');
+                }
+            });
+        });
+    </script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"7f7b0fd8732c4326aae4b9d58d5c514a","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
